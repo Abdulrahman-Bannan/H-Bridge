@@ -1,3 +1,5 @@
+[العربية](design.ar.md) · **English**
+
 # Rev D design notebook
 
 [Project overview](../README.md)

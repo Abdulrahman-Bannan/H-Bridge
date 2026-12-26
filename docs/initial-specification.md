@@ -1,3 +1,5 @@
+[العربية](initial-specification.ar.md) · **English**
+
 # Laboratory H-Bridge
 
 **48V / 5A — Power Electronics Laboratory Module**

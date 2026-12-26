@@ -1,3 +1,5 @@
+[العربية](bring-up.ar.md) · **English**
+
 # Rev D fabrication and bring-up log
 
 [Overview](../README.md) · [Design calculations](design.md) · [Hardware files](../hardware/H-Bridge-RevD.zip)

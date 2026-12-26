@@ -1,3 +1,5 @@
+[العربية](README.ar.md) · **English**
+
 # Laboratory H-Bridge
 
 **Rev D · Bare PCB fabricated · Assembly and electrical testing pending**
