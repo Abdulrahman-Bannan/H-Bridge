@@ -1,6 +1,6 @@
 # Rev D design notebook
 
-[Project overview](../README.md) · [Arabic calculations and exercises](power-stage-ar.pdf)
+[Project overview](../README.md)
 
 All figures below are nominal calculations or design choices. Bench results will go in the [test log](bring-up.md).
 
@@ -47,7 +47,7 @@ A low FAULT_N sets FAULT_Q. U7 inverts the latched state to turn Q1 off, allowin
 
 C23 and C24 provide 940 µF nominal bulk capacitance. At 48 V they store about 1.08 J. Returning 0.2 J to this capacitance alone would raise it to about 52.2 V. C25 and C26 provide local bypassing.
 
-D1 has a 1.5KE62A footprint. Confirm population, polarity and clamping behavior against the actual part. A transient suppressor cannot absorb sustained motor braking energy. Leave R48–R51 and C42–C45 unpopulated until ringing is measured. See pages 19–21 of the guide.
+D1 has a 1.5KE62A footprint. Confirm population, polarity and clamping behavior against the actual part. A transient suppressor cannot absorb sustained motor braking energy. Leave R48–R51 and C42–C45 unpopulated until ringing is measured.
 
 ## Component references
 

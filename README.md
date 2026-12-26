@@ -14,11 +14,10 @@ A reusable full bridge for studying PWM, motor drive and switching losses with a
 | --- | --- |
 | [Rev D hardware package](hardware/H-Bridge-RevD.zip) | KiCad 10 board, project rules, custom footprints, DRC report, copper and drill templates, assembly guide in Arabic |
 | [Design decisions and calculations](docs/design.md) | Gate drive, sensing, fault handling and changes from the initial proposal |
-| [دليل مرحلة القدرة بالعربية](docs/power-stage-ar.pdf) | 30 pages of diagrams, calculations, assembly checks and exercises |
 | [Fabrication and test log](docs/bring-up.md) | Home fabrication notes, inspection steps and pending measurements |
 | [Original proposal](docs/initial-specification.md) | Revision 0.1, December 2026 |
 
-The archive contains PCB sources only. A matching editable schematic is pending. The study guide maps older schematic references to Rev D on page 3. Use the board references below for assembly.
+The archive contains PCB sources only. A matching editable schematic is pending. Use the board references below for assembly.
 
 ## What changed during design
 
