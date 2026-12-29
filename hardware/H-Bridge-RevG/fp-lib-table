@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+    (lib (name "BridgeD") (type "KiCad") (uri "${KIPRJMOD}/BridgeD.pretty") (options "") (descr "Bridge D clearances"))
+)

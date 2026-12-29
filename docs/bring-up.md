@@ -1,37 +1,39 @@
 [العربية](bring-up.ar.md) · **English**
 
-# Rev D fabrication and bring-up log
+# Revision history and bench plan
 
-[Overview](../README.md) · [Design calculations](design.md) · [Hardware files](../hardware/H-Bridge-RevD.zip)
+[Overview](../README.md) · [Design calculations](design.md) · [Current KiCad project](../hardware/H-Bridge-RevG)
 
-## December 2026 · Bare board
+## What changed
 
-The prototype was made at home using two-sided toner transfer and manual drilling. Aligning the drill template and toner images proved difficult. The revision enlarges many copper lands to tolerate hand drilling. A photo and dimensional inspection of the finished board are pending.
+| Revision | Change | Evidence |
+| --- | --- | --- |
+| **G** | Moved C25 to a 5 mm through-hole footprint for a 100 nF, 100 V ceramic. Adjusted D1 placement and nearby routes. | Current CAD release. Fabrication and measurements pending. |
+| F | Moved the two 1 nF filter capacitors C7 and C28 to 2.5 mm through-hole footprints. | Design iteration |
+| E | Replaced the two SS110 bootstrap diodes with vertical UF4004 parts and synchronized the schematic and PCB. | Design iteration |
+| [D](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge/tree/88f18e30b6a5d6cd0c4c565d77871f685666a979) | Made a bare board with two-sided toner transfer and manual drilling. Paper and toner templates were hard to align, so the design used wider copper lands. | Fabricated bare copper only |
 
-| CAD check | Rev D |
-| --- | --- |
-| Outline | 122 × 78 mm |
-| Copper layers / vias | 2 / 0 |
-| Minimum routed width | 0.50 mm |
-| General clearance / power class clearance | 0.40 mm / 0.60 mm |
-| Component holes | 139 including optional positions |
-| Drilling | 105 at 1 mm, 34 larger |
-| Minimum through-hole land width | 1.90 mm |
-| KiCad DRC report | 0 violations, 0 unconnected pads |
+The old copper and drill templates belong to Rev D. Generate both sides and the drill pattern from the same Rev G board. Check scale on both axes before transfer.
 
-These figures describe the CAD files. Inspect the etched copper independently. The minimum routed width does not specify the current capacity of the power path.
+## Before assembly
 
-## Assembly checklist
+The [drill table](../hardware/H-Bridge-RevG/RevG-Pad-Drill.csv) covers 149 component holes, including the optional positions. Of these, 111 are 1 mm and 38 are larger. The four mechanical mounting holes are separate. The smallest copper land is 1.90 mm across, including the hole. General and power clearances are 0.40 and 0.60 mm.
 
-- [ ] Use Rev D templates together. Confirm scale on both axes. C5 and C29 lead spacing changed since Rev C.
-- [ ] Inspect drill breakout, burrs, broken traces and bridges, especially the two tracks under C36.
-- [ ] Use Drilling.csv and page 6 of the assembly guide. Holes are unplated. The routing calls for 29 leads soldered on both sides and 35 with front-side connections, including optional pads.
-- [ ] Test continuity from remote copper points across each required layer transition. Touching only the component lead can conceal an open joint.
-- [ ] Confirm the ground tie at NT1 and inspect for accidental copper bypassing R25/R27.
-- [ ] Check MOSFET drain-tab insulation if sharing a heatsink. Verify capacitor and diode polarity. Resolve D1 before increasing bus voltage.
-- [ ] Leave all four RC snubber positions open for initial characterization.
+**Hand-drilled holes have no plated barrel.** Use the [per-pin track map](../hardware/RevG-Track-Sides.csv) to plan access before seating a part. F means front, B means back. The map counts routed tracks only. Inspect copper pours separately, particularly on GND.
 
-## Measurement plan
+| Track sides | Pins | Examples |
+| --- | ---: | --- |
+| F+B | 29 | U9 and U10 pins 2, 3 and 13. Solder both sides for layer transitions. |
+| F | 37 | Both leads of C28 and J1 pin 1 |
+| B | 77 | C7, C25, D12, D13 and both J2 terminals |
+| No track | 6 | NC pins 4, 8 and 14 on each IR2110 |
+
+- [ ] Inspect for drill breakout, burrs, shorts and open traces, including the tracks under C36. Check continuity between remote copper points across layer transitions.
+- [ ] Confirm that NT1 is the intended ground connection and that no copper bypasses R25/R27.
+- [ ] Check MOSFET drain-tab isolation on a shared heatsink, diode orientation and capacitor voltage ratings.
+- [ ] Leave D1, R48–R51 and C42–C45 unpopulated per the [BOM](../hardware/RevG-BOM.csv). Review the transient protection and returned energy path before raising the bus voltage.
+
+## Bench plan
 
 | Stage | Record | Status |
 | --- | --- | --- |

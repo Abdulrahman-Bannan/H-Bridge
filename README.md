@@ -1,57 +1,60 @@
-[العربية](README.ar.md) · **English**
+**English** · [العربية](README.ar.md)
 
 # Laboratory H-Bridge
 
-**Rev D · Bare PCB fabricated · Assembly and electrical testing pending**
+A two-layer power stage for studying PWM, motor drive and switching losses. The external controller supplies four gate commands, so the same bridge can be used to compare control strategies and observe how current flows through a load.
 
-A reusable full bridge for studying PWM, motor drive and switching losses with an external controller. The design targets **12–48 V DC and 5 A continuous**. These are goals. No operating voltage, load current, switching frequency or protection response has been verified on this board.
+**Rev G** is the current design. The schematic and PCB pass the KiCad checks. Fabrication and electrical testing of Rev G are pending.
 
-![Rev D front layout, showing the four MOSFETs, drivers, current shunts and boost supply](docs/front.png)
+[**Download Rev G · KiCad 10**](https://raw.githubusercontent.com/Abdulrahman-Bannan/Laboratory-H-Bridge/main/hardware/H-Bridge-RevG-Unified.zip)　·　[View schematic](hardware/RevG-Schematic.pdf)　·　[Parts list](hardware/RevG-BOM.csv)　·　[Browse source](hardware/H-Bridge-RevG)
 
-*KiCad layout preview, component side. See the [reverse side](docs/back.png) for the sensor, gate resistors and surface-mount parts.*
+<a href="docs/front.png"><img src="docs/front.png" width="49%" alt="Rev G front with the MOSFET row, gate drivers, bulk capacitors and boost converter"></a>
+<a href="docs/back.png"><img src="docs/back.png" width="49%" alt="Rev G back with the ACS712, gate resistors and logic ground tie"></a>
 
-## Project files
+*KiCad renders of the front and back. Select either view for detail.*
 
-| Resource | Contents |
+## Design targets
+
+| Parameter | Target | What still needs measurement |
+| --- | --- | --- |
+| DC bus | 12–48 V | Switching peaks and bus rise with an inductive load |
+| Continuous load current | 5 A | Temperature rise in the switches, shunt and copper |
+| PWM frequency | Up to 50 kHz | Dead time, switching losses and bootstrap droop |
+| Logic supply | Separate 5 V input | Startup current and gate-drive rail under load |
+
+## Inside the bridge
+
+- **Power stage** — Four IRFB4110 MOSFETs form two half-bridges. Two IR2110 drivers use bootstrap supplies that need periodic recharge. Continuous high-side operation at 100% duty is outside the design envelope.
+- **Current sensing** — The ACS712 measures bidirectional load current. A 50 mΩ shunt monitors bridge return current. Comparing the two reveals when current circulates in the load without crossing the shunt.
+- **Fault handling** — An LM393 monitors overcurrent and driver undervoltage. A 74LS00 latch is intended to hold both drivers off after a fault. Trip delay and reset behavior remain unverified.
+
+[Design calculations](docs/design.md) · [Revision history and test plan](docs/bring-up.md) · [Original proposal](docs/initial-specification.md)
+
+## Open the project
+
+Extract the [complete ZIP](hardware/H-Bridge-RevG-Unified.zip) and open `H-Bridge-RevG.kicad_pro` in KiCad 10. Keep the three subsheets, `BridgeD.pretty` and `fp-lib-table` together. The library retains its original name because Rev G uses those custom footprints.
+
+| Hardware file | What to check |
 | --- | --- |
-| [Rev D hardware package](hardware/H-Bridge-RevD.zip) | KiCad 10 board, project rules, custom footprints, DRC report, copper and drill templates, assembly guide in Arabic |
-| [Design decisions and calculations](docs/design.md) | Gate drive, sensing, fault handling and changes from the initial proposal |
-| [Fabrication and test log](docs/bring-up.md) | Home fabrication notes, inspection steps and pending measurements |
-| [Original proposal](docs/initial-specification.md) | Revision 0.1, December 2026 |
+| [Four-sheet schematic](hardware/RevG-Schematic.pdf) | Connectors, power stage, gate drivers and protection |
+| [Assembly BOM](hardware/RevG-BOM.csv) | 36 surface-mount and 37 through-hole parts to fit. Nine positions marked DNP |
+| [Pad and drill table](hardware/H-Bridge-RevG/RevG-Pad-Drill.csv) | 149 component holes on a 122 × 78 mm board with no vias |
+| [Track sides by pin](hardware/RevG-Track-Sides.csv) | Identify front, rear and two-sided solder joints before fitting parts on an unplated board |
+| [ERC](hardware/H-Bridge-RevG/H-Bridge-RevG-ERC.txt) · [DRC and schematic parity](hardware/H-Bridge-RevG/H-Bridge-RevG-DRC.txt) | Zero reported violations, unconnected pads or schematic mismatches |
 
-The archive contains PCB sources only. A matching editable schematic is pending. Use the board references below for assembly.
+## Connections
 
-## What changed during design
+**J2** accepts bus power on pin 1 (`DC_BUS`) and pin 2 (`PGND`). **J3** connects the load between pin 2 (`OUT_A`) and pin 1 (`VS2`). Both outputs switch. **J1** has two header groups separated by an empty column.
 
-- Four IRFB4110 MOSFETs and two IR2110 drivers form the bridge. The controller must generate non-overlapping commands for each leg.
-- Rev D uses bootstrap supplies. The charge pump was deferred, so continuous high-side operation at 100% duty is outside this revision's scope.
-- A separate 5 V input powers the logic and an onboard MT3608 boost stage for the gate drivers. The DC bus alone cannot power the module.
-- An ACS712 measures load current. A low-side shunt and LM393 provide a separate fault path with a 74LS00 latch. Fault timing and reset behavior still require testing.
-
-## Connectors
-
-J2 pin 1 is DC_BUS and pin 2 is PGND. Connect the load between J3 pin 2 (OUT_A) and pin 1 (VS2, output B). Both outputs switch.
-
-| J1 odd | Signal | J1 even | Signal |
-| --- | --- | --- | --- |
+| J1 | Signal | J1 | Signal |
+| ---: | --- | ---: | --- |
 | 1 | +5 V input | 2 | GND |
 | 3 | HIN_A | 4 | LIN_A |
 | 5 | HIN_B | 6 | LIN_B |
 | 7 | RESET_IN | 8 | FAULT_Q |
 | 9 | I_SENSE | 10 | GND |
 
-J1 is split into two header groups with a vacant column. Check pin numbers against the board. Verify logic thresholds and analog input range before connecting a 3.3 V controller. There is no separate ENABLE or V_SENSE pin on this revision.
+> [!WARNING]
+> Keep J2 disconnected until gate timing and shutdown have been verified. The controller must enforce dead time on each leg. Check logic thresholds and the analog input range before using a 3.3 V controller.
 
-## Progress
-
-- [x] Define targets and select the power devices.
-- [x] Design the driver supply, sensing and fault circuits.
-- [x] Route a two-layer board and fabricate the bare prototype.
-- [ ] Inspect and assemble the prototype.
-- [ ] Verify the supplies, fault latch, bootstrap refresh and dead time.
-- [ ] Test at low voltage with a current limit, then characterize switching and thermal performance.
-- [ ] Publish scope captures, measured limits and any corrections.
-
-**Before powering up:** The controller is a separate development stage. Keep the bus disconnected until the drive signals and shutdown path are verified. The board has no proven short-circuit protection or regenerative braking capacity.
-
-Abdulrahman Bannan · Power Electronics · December 2026
+[Abdulrahman Bannan](https://github.com/Abdulrahman-Bannan) · Power Electronics

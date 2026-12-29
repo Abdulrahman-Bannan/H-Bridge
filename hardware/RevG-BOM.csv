@@ -1,0 +1,47 @@
+Assembly,Mount,Side,Value,Qty,References,KiCad footprint
+Fit,SMD,Back,100nF,5,C6 C27 C30 C33 C34,Capacitor_SMD:C_1206_3216Metric
+Fit,SMD,Front,100nF,1,C35,Capacitor_SMD:C_1206_3216Metric
+Fit,SMD,Back,100nF,1,C36,BridgeD:C_1206_3216Metric_BridgeD
+Fit,SMD,Front,22uF,2,C37 C41,Capacitor_SMD:C_1210_3225Metric
+Fit,SMD,Front,SS34,1,D14,Diode_SMD:D_SMC
+Fit,SMD,Front,22uH,1,L2,Inductor_SMD:L_Bourns_SDR0604
+Fit,SMD,Back,15R,4,R21 R22 R26 R28,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Back,10K,6,R23 R24 R29 R30 R31 R41,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Back,1K,1,R32,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Back,470R,1,R33,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Front,1K,2,R34 R45,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Front,470R,1,R35,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Back,4.7K,1,R36,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Back,2.2R,2,R37 R38,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Front,100K,1,R39,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Front,4.7K,1,R40,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Front,33K,1,R43,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Front,10K,1,R44,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Front,330K,1,R47,Resistor_SMD:R_1206_3216Metric
+Fit,SMD,Back,ACS712xLCTR-20A,1,U1,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+Fit,SMD,Front,MT3608,1,U11,BridgeD:SOT-23-6_BridgeD
+Fit,THT,Front,10uF,1,C5,BridgeD:CP_Radial_D5.0mm_P3.40mm_BridgeD
+Fit,THT,Front,1nF,2,C7 C28,BridgeD:C_Disc_D5.0mm_W2.5mm_P2.50mm_Pad2
+Fit,THT,Front,470uF,2,C23 C24,Capacitor_THT:CP_Radial_D18.0mm_P7.50mm
+Fit,THT,Front,100nF 100V,1,C25,BridgeD:C_Disc_D7.0mm_W2.5mm_P5.00mm_Pad2
+Fit,THT,Front,1uF,3,C26 C38 C39,Capacitor_THT:C_Rect_L13.0mm_W6.0mm_P10.00mm_FKS3_FKP3_MKS4
+Fit,THT,Front,10uF,1,C29,BridgeD:Logic_CP_Radial_D5.0mm_P2.50mm_BridgeD
+Fit,THT,Front,10uF,2,C31 C32,BridgeD:CP_Radial_D5.0mm_P2.50mm_BridgeD
+Fit,THT,Front,100uF,1,C40,BridgeD:CP_Radial_D6.3mm_P2.50mm_BridgeD
+Fit,THT,Front,15v,4,D8 D9 D10 D11,BridgeD:D_DO-35_SOD27_P7.62mm_Horizontal_BridgeD
+Fit,THT,Front,UF4004,2,D12 D13,BridgeD:D_DO-41_P2.54mm_Vertical_AnodeUp_RevE
+Fit,THT,Front,Conn_02x05_Odd_Even,1,J1,BridgeD:Header_2x02_gap_2x03_P2.54mm_BridgeD
+Fit,THT,Front,Screw_Terminal_01x02,2,J2 J3,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+Fit,THT,Front,2N3904,1,Q1,BridgeD:TO-92_Inline_Wide_BridgeD
+Fit,THT,Front,IRFB4110,4,Q2 Q3 Q4 Q5,Package_TO_SOT_THT:TO-220-3_Vertical
+Fit,THT,Front,1K,1,RV2,BridgeD:Potentiometer_Bourns_3296W_Vertical_BridgeD
+Fit,THT,Front,0.1,2,R25 R27,Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+Fit,THT,Front,4.7K,1,R42,BridgeD:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal_BridgeD
+Fit,THT,Front,3.3K,1,R52,BridgeD:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal_BridgeD
+Fit,THT,Front,TL431LP,1,U2,BridgeD:TO-92_Inline_Wide_BridgeD
+Fit,THT,Front,74LS00,1,U7,BridgeD:DIP-14_W7.62mm_BridgeD
+Fit,THT,Front,LM393,1,U8,BridgeD:DIP-8_W7.62mm_BridgeD
+Fit,THT,Front,IR2110,2,U9 U10,BridgeD:Drivers_DIP-14_W7.62mm_BridgeD
+DNP,THT,Front,TBD,4,C42 C43 C44 C45,BridgeD:C_Rect_L7.2mm_W2.5mm_P5.00mm_BridgeD
+DNP,THT,Front,1.5KE62A,1,D1,Diode_THT:D_DO-201AD_P3.81mm_Vertical_AnodeUp
+DNP,THT,Front,TBD,4,R48 R49 R50 R51,Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal

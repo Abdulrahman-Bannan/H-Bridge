@@ -1,6 +1,8 @@
 [العربية](initial-specification.ar.md) · **English**
 
-# Laboratory H-Bridge
+# Laboratory H-Bridge · Original proposal
+
+> **Historical document, 12 December 2026.** The charge pump and controller interface changed during development. Use the [Rev G overview and pinout](../README.md) for the current design.
 
 **48V / 5A — Power Electronics Laboratory Module**
 
@@ -160,7 +162,7 @@ Reference designs will be studied and adapted according to the project requireme
 
 ## Development Note
 
-This repository documents an engineering project in progress, not a validated hardware design.
+The electrical specifications in this proposal are design goals.
 
 Design specifications, components, and circuit architecture may change as a result of calculations, simulations, component availability, and experimental testing.
 

@@ -1,0 +1,10 @@
+# KiCad local sessions and automatic backups
+*.kicad_prl
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+_autosave-*
+fp-info-cache
+.DS_Store
+Thumbs.db
