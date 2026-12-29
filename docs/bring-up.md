@@ -11,7 +11,7 @@
 | **G** | Moved C25 to a 5 mm through-hole footprint for a 100 nF, 100 V ceramic. Adjusted D1 placement and nearby routes. | Current CAD release. Fabrication and measurements pending. |
 | F | Moved the two 1 nF filter capacitors C7 and C28 to 2.5 mm through-hole footprints. | Design iteration |
 | E | Replaced the two SS110 bootstrap diodes with vertical UF4004 parts and synchronized the schematic and PCB. | Design iteration |
-| [D](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge/tree/88f18e30b6a5d6cd0c4c565d77871f685666a979) | Made a bare board with two-sided toner transfer and manual drilling. Paper and toner templates were hard to align, so the design used wider copper lands. | Fabricated bare copper only |
+| [D](https://github.com/Abdulrahman-Bannan/H-Bridge/tree/88f18e30b6a5d6cd0c4c565d77871f685666a979) | Made a bare board with two-sided toner transfer and manual drilling. Paper and toner templates were hard to align, so the design used wider copper lands. | Fabricated bare copper only |
 
 The old copper and drill templates belong to Rev D. Generate both sides and the drill pattern from the same Rev G board. Check scale on both axes before transfer.
 

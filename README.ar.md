@@ -8,7 +8,7 @@
 
 **الإصدار المعتمد للتصميم هو Rev G.** اجتاز المخطط واللوحة فحوص KiCad. ما زال تصنيع هذا الإصدار واختباره كهربائياً بانتظار التنفيذ.
 
-[**تنزيل مشروع KiCad 10 كاملاً**](https://raw.githubusercontent.com/Abdulrahman-Bannan/Laboratory-H-Bridge/main/hardware/H-Bridge-RevG-Unified.zip)　·　[المخطط PDF](hardware/RevG-Schematic.pdf)　·　[قائمة القطع](hardware/RevG-BOM.csv)　·　[تصفّح الملفات](hardware/H-Bridge-RevG)
+[**تنزيل مشروع KiCad 10 كاملاً**](https://raw.githubusercontent.com/Abdulrahman-Bannan/H-Bridge/main/hardware/H-Bridge-RevG-Unified.zip)　·　[المخطط PDF](hardware/RevG-Schematic.pdf)　·　[قائمة القطع](hardware/RevG-BOM.csv)　·　[تصفّح الملفات](hardware/H-Bridge-RevG)
 
 <a href="docs/front.png"><img src="docs/front.png" width="49%" alt="الوجه الأمامي للإصدار G ويظهر فيه صف الموسفتات ودارتا القيادة ومكثفات الناقل ورافع الجهد"></a>
 <a href="docs/back.png"><img src="docs/back.png" width="49%" alt="الوجه الخلفي للإصدار G ويظهر فيه حساس التيار ومقاومات البوابات ونقطة ربط الأرضي"></a>

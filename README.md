@@ -6,7 +6,7 @@ A two-layer power stage for studying PWM, motor drive and switching losses. The 
 
 **Rev G** is the current design. The schematic and PCB pass the KiCad checks. Fabrication and electrical testing of Rev G are pending.
 
-[**Download Rev G · KiCad 10**](https://raw.githubusercontent.com/Abdulrahman-Bannan/Laboratory-H-Bridge/main/hardware/H-Bridge-RevG-Unified.zip)　·　[View schematic](hardware/RevG-Schematic.pdf)　·　[Parts list](hardware/RevG-BOM.csv)　·　[Browse source](hardware/H-Bridge-RevG)
+[**Download Rev G · KiCad 10**](https://raw.githubusercontent.com/Abdulrahman-Bannan/H-Bridge/main/hardware/H-Bridge-RevG-Unified.zip)　·　[View schematic](hardware/RevG-Schematic.pdf)　·　[Parts list](hardware/RevG-BOM.csv)　·　[Browse source](hardware/H-Bridge-RevG)
 
 <a href="docs/front.png"><img src="docs/front.png" width="49%" alt="Rev G front with the MOSFET row, gate drivers, bulk capacitors and boost converter"></a>
 <a href="docs/back.png"><img src="docs/back.png" width="49%" alt="Rev G back with the ACS712, gate resistors and logic ground tie"></a>
