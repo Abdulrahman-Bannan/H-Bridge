@@ -1,6 +1,6 @@
 **English** · [العربية](README.ar.md)
 
-# Laboratory H-Bridge
+# H-Bridge
 
 A two-layer power stage for studying PWM, motor drive and switching losses. The external controller supplies four gate commands, so the same bridge can be used to compare control strategies and observe how current flows through a load.
 

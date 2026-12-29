@@ -1,10 +1,10 @@
 [العربية](initial-specification.ar.md) · **English**
 
-# Laboratory H-Bridge · Original proposal
+# H-Bridge · Original proposal
 
 > **Historical document, 12 December 2026.** The charge pump and controller interface changed during development. Use the [Rev G overview and pinout](../README.md) for the current design.
 
-**48V / 5A — Power Electronics Laboratory Module**
+**48V / 5A — MOSFET Full Bridge**
 
 **Project Status:** Under Development  
 **Design Revision:** 0.1  
@@ -13,7 +13,7 @@
 
 ## 1. Project Overview
 
-The objective of this project is to design and develop a versatile H-Bridge module for laboratory experiments in power electronics.
+The objective of this project is to design and develop a versatile H-Bridge module for power electronics experiments.
 
 The module is intended to provide a reusable power stage for different applications without requiring a new bridge circuit for each experiment.
 
