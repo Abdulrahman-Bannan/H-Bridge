@@ -4,7 +4,7 @@
 
 A two-layer power stage for studying PWM, motor drive and switching losses. The external controller supplies four gate commands, so the same bridge can be used to compare control strategies and observe how current flows through a load.
 
-**Rev G** is the current design. The schematic and PCB pass the KiCad checks. Fabrication and electrical testing of Rev G are pending.
+**Rev G** is the current design. The schematic and PCB pass the KiCad checks. I fabricated a two-layer prototype based on Rev G. Assembly and electrical checks are pending.
 
 [**Download Rev G · KiCad 10**](https://raw.githubusercontent.com/Abdulrahman-Bannan/H-Bridge/main/hardware/H-Bridge-RevG-Unified.zip)　·　[View schematic](hardware/RevG-Schematic.pdf)　·　[Parts list](hardware/RevG-BOM.csv)　·　[Browse source](hardware/H-Bridge-RevG)
 
@@ -12,6 +12,15 @@ A two-layer power stage for studying PWM, motor drive and switching losses. The 
 <a href="docs/back.png"><img src="docs/back.png" width="49%" alt="Rev G back with the ACS712, gate resistors and logic ground tie"></a>
 
 *KiCad renders of the front and back. Select either view for detail.*
+
+## PCB fabrication
+
+<a href="docs/pcb-front.jpg"><img src="docs/pcb-front.jpg" width="49%" alt="Front of the hand-drilled board with the MOSFET footprints along the top edge"></a>
+<a href="docs/pcb-back.jpg"><img src="docs/pcb-back.jpg" width="49%" alt="Back of the bare board showing the copper traces, shunt pads and ground tie"></a>
+
+*Front and back before soldering. Select either photo for a closer look.*
+
+I transferred the copper patterns to both sides of the 122 × 78 mm board with toner and drilled the holes by hand. The printed legend still reads `REV D`. The [fabrication notes](docs/bring-up.md#prototype) explain how this board differs from the published Rev G layout.
 
 ## Design targets
 

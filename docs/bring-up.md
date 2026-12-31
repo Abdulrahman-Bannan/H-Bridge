@@ -8,12 +8,22 @@
 
 | Revision | Change | Evidence |
 | --- | --- | --- |
-| **G** | Moved C25 to a 5 mm through-hole footprint for a 100 nF, 100 V ceramic. Adjusted D1 placement and nearby routes. | Current CAD release. Fabrication and measurements pending. |
+| **G** | Moved C25 to a 5 mm through-hole footprint for a 100 nF, 100 V ceramic. Adjusted D1 placement and nearby routes. | Current CAD release. A prototype with local layout changes has been fabricated. Measurements are pending. |
 | F | Moved the two 1 nF filter capacitors C7 and C28 to 2.5 mm through-hole footprints. | Design iteration |
 | E | Replaced the two SS110 bootstrap diodes with vertical UF4004 parts and synchronized the schematic and PCB. | Design iteration |
 | [D](https://github.com/Abdulrahman-Bannan/H-Bridge/tree/88f18e30b6a5d6cd0c4c565d77871f685666a979) | Made a bare board with two-sided toner transfer and manual drilling. Paper and toner templates were hard to align, so the design used wider copper lands. | Fabricated bare copper only |
 
 The old copper and drill templates belong to Rev D. Generate both sides and the drill pattern from the same Rev G board. Check scale on both axes before transfer.
+
+<a id="prototype"></a>
+
+## Prototype before soldering
+
+[Front photograph](pcb-front.jpg) · [Back photograph](pcb-back.jpg)
+
+The prototype uses the through-hole C25 footprint introduced in Rev G. The print artwork retained the older `REV D` legend. Comparing the artwork with the published Rev G PCB shows shifts in C25 and R48 and changes to a few traces. The 149 component hole centers line up between the two digital copper patterns. Physical alignment, continuity and isolation still need inspection.
+
+The main challenge was keeping the two toner patterns aligned during transfer and centering the drill on each copper pad. Before fitting parts, inspect the copper ring around each hole on both sides. A hole that looks centered on one side can cut into the pad on the other.
 
 ## Before assembly
 
